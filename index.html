@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Smart Campus AYU</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<link rel="manifest"
+href="manifest.json">
+
+<meta name="theme-color"
+content="#8B5A2B">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+
+<!-- ======================
+     SPLASH SCREEN
+====================== -->
+
+<div id="splash">
+
+<div class="logo">
+🧸
+</div>
+
+<h1>SMART CAMPUS</h1>
+
+<p>AYU Edition</p>
+
+<div class="loader"></div>
+
+</div>
+
+<!-- ======================
+     LOGIN
+====================== -->
+
+<div id="login-page">
+
+<div class="login-card">
+
+<div class="login-logo">
+🧸
+</div>
+
+<h2>Smart Campus</h2>
+
+<p>
+Masuk ke akun mahasiswa
+</p>
+
+<input
+type="text"
+id="npm"
+placeholder="Masukkan NPM">
+
+<input
+type="password"
+id="password"
+placeholder="Masukkan Password">
+
+<button onclick="login()">
+
+Masuk
+
+</button>
+
+<small>
+
+Demo Login
+
+<br>
+
+NPM : 242302026
+
+<br>
+
+Password : ayu123
+
+</small>
+
+</div>
+
+</div>
+
+<!-- ======================
+     APP
+====================== -->
+
+<div id="app">
+
+<!-- ======================
+     HERO
+====================== -->
+
+<div class="hero">
+
+<div class="hero-top">
+
+<div>
+
+<h2>
+Halo, Ayu 👋
+</h2>
+
+<p>
+Selamat Datang di Smart Campus
+</p>
+
+</div>
+
+<div class="hero-right">
+
+<button id="darkBtn">
+🌙
+</button>
+
+<img
+id="headerPhoto"
+src="https://i.pravatar.cc/200?img=12">
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<h3>
+🧸 Smart Campus AYU
+</h3>
+
+<p>
+Sistem Informasi Akademik Modern
+</p>
+
+</div>
+
+</div>
+
+<!-- ======================
+     HOME
+====================== -->
+
+<div
+id="home"
+class="page active">
+
+<div class="container">
+
+<div class="stats">
+
+<div class="stat-card">
+
+<h2>4</h2>
+
+<p>Jadwal</p>
+
+</div>
+
+<div class="stat-card">
+
+<h2>3</h2>
+
+<p>Tugas</p>
+
+</div>
+
+</div>
+
+<div class="card red-card">
+
+<h3>
+✨ Motivasi Hari Ini
+</h3>
+
+<p>
+Pendidikan adalah senjata paling ampuh untuk mengubah dunia.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+📚 Kuliah Hari Ini
+</h3>
+
+<p>
+Pemrograman Web
+</p>
+
+<small>
+08.00 - 10.00 WIB
+</small>
+
+</div>
+
+<div class="card">
+
+<h3>
+📝 Deadline Terdekat
+</h3>
+
+<p>
+Use Case Diagram
+</p>
+
+<small>
+Besok
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ======================
+     JADWAL
+====================== -->
+
+<div
+id="jadwal"
+class="page">
+
+<div class="container">
+
+<div class="card">
+
+<h3>
+📅 Jadwal Kuliah
+</h3>
+
+<ul class="list">
+
+<li>
+Senin<br>
+Pemrograman Web
+</li>
+
+<li>
+Selasa<br>
+Basis Data
+</li>
+
+<li>
+Rabu<br>
+Analisis Sistem
+</li>
+
+<li>
+Kamis<br>
+Akuntansi Komputer
+</li>
+
+<li>
+Jumat<br>
+Pendidikan Agama
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ======================
+     TUGAS
+====================== -->
+
+<div
+id="tugas"
+class="page">
+
+<div class="container">
+
+<div class="card">
+
+<h3>
+📝 Daftar Tugas
+</h3>
+
+<div class="task">
+<input type="checkbox">
+<span>Use Case Diagram</span>
+</div>
+
+<div class="task">
+<input type="checkbox">
+<span>Class Diagram</span>
+</div>
+
+<div class="task">
+<input type="checkbox">
+<span>BPMN Sistem</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ======================
+     PROFIL
+====================== -->
+
+<div
+id="profil"
+class="page">
+
+<div class="container">
+
+<div class="card profile">
+
+<img
+id="profileImage"
+src="https://i.pravatar.cc/300?img=12"
+alt="Foto Profil">
+
+<input
+type="file"
+id="uploadPhoto"
+accept="image/*">
+
+<h2>
+Neng Ayu Wulandari
+</h2>
+
+<p>
+NIM : 242302026
+</p>
+
+<p>
+D3 Komputerisasi Akuntansi
+</p>
+
+<p>
+Semester 4
+</p>
+
+<p>
+Universitas Ma'soem
+</p>
+
+<div class="profile-actions">
+
+<a
+href="https://nengayu.vercel.app/"
+target="_blank"
+class="cv-btn">
+
+<i class="bi bi-file-earmark-person-fill"></i>
+
+<span>
+CV & Portfolio
+</span>
+
+</a>
+
+<a
+href="https://www.instagram.com/ayuwlndrrrr"
+target="_blank"
+class="ig-btn">
+
+<i class="bi bi-instagram"></i>
+
+<span>
+Instagram Saya
+</span>
+
+</a>
+
+<button
+class="logout-btn"
+onclick="logout()">
+
+<i class="bi bi-box-arrow-right"></i>
+
+<span>
+Logout
+</span>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ======================
+     BOTTOM NAV
+====================== -->
+
+<div class="bottom-nav">
+
+<button
+class="nav active"
+onclick="showPage('home',this)">
+
+<i class="bi bi-house-fill"></i>
+
+<span>Home</span>
+
+</button>
+
+<button
+class="nav"
+onclick="showPage('jadwal',this)">
+
+<i class="bi bi-calendar-event"></i>
+
+<span>Jadwal</span>
+
+</button>
+
+<button
+class="nav"
+onclick="showPage('tugas',this)">
+
+<i class="bi bi-journal-check"></i>
+
+<span>Tugas</span>
+
+</button>
+
+<button
+class="nav"
+onclick="showPage('profil',this)">
+
+<i class="bi bi-person-circle"></i>
+
+<span>Profil</span>
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
